@@ -18,9 +18,9 @@ export default function HomeScreen() {
   }
 
   return (
-    <View style={{ flex: 1, paddingTop: 30 }}>
+    <View style={{ flex: 1, paddingTop: 30, paddingBottom: 50 }}>
       <WebView
-        source={{ uri: "https://www.youtube.com" }}
+        source={{ uri: "https://www.xamidov.uz" }}
         startInLoadingState
         renderLoading={() => <ActivityIndicator size="large" />}
       />
