@@ -1,7 +1,8 @@
 import { useNetInfo } from "@react-native-community/netinfo";
 import { router } from "expo-router";
 import { useEffect } from "react";
-import { ActivityIndicator, View } from "react-native";
+import { ActivityIndicator } from "react-native";
+import { SafeAreaView } from "react-native-safe-area-context";
 import { WebView } from "react-native-webview";
 
 export default function HomeScreen() {
@@ -18,12 +19,12 @@ export default function HomeScreen() {
   }
 
   return (
-    <View style={{ flex: 1, paddingTop: 30, paddingBottom: 50 }}>
+    <SafeAreaView style={{ flex: 1 }} edges={["top", "bottom"]}>
       <WebView
-        source={{ uri: "https://www.xamidov.uz" }}
+        source={{ uri: "https://www.figmamarket.com" }}
         startInLoadingState
         renderLoading={() => <ActivityIndicator size="large" />}
       />
-    </View>
+    </SafeAreaView>
   );
 }
