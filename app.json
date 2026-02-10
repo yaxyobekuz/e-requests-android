@@ -20,7 +20,7 @@
       },
       "edgeToEdgeEnabled": true,
       "predictiveBackGestureEnabled": false,
-      "package": "com.silvante.android"
+      "package": "com.silvante.emurojatandroidilovasi"
     },
     "web": {
       "output": "static",
@@ -48,7 +48,7 @@
     "extra": {
       "router": {},
       "eas": {
-        "projectId": "44e0f1cb-78c8-4422-9d6c-8de4fa933046"
+        "projectId": "6f941773-4206-493c-bb39-9337869e4837"
       }
     }
   }
