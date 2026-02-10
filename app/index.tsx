@@ -21,7 +21,7 @@ export default function HomeScreen() {
   return (
     <SafeAreaView style={{ flex: 1 }} edges={["top", "bottom"]}>
       <WebView
-        source={{ uri: "https://www.figmamarket.com" }}
+        source={{ uri: "https://e-murojaat.netlify.app" }}
         startInLoadingState
         renderLoading={() => <ActivityIndicator size="large" />}
       />
