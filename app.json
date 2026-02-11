@@ -1,7 +1,7 @@
 {
   "expo": {
-    "name": "E-Murojat",
-    "slug": "e-murojat-android-ilovasi",
+    "name": "e-Murojaat",
+    "slug": "e-murojaat-android-ilovasi",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/images/icon.png",
@@ -48,7 +48,7 @@
     "extra": {
       "router": {},
       "eas": {
-        "projectId": "6f941773-4206-493c-bb39-9337869e4837"
+        "projectId": "adbb1e8a-4b97-4618-95e8-c0a80ab9cf5a"
       }
     }
   }
