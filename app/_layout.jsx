@@ -23,7 +23,7 @@ export default function RootLayout() {
           options={{ presentation: "modal", title: "Modal" }}
         />
       </Stack>
-      <StatusBar style="auto" />
+      <StatusBar style="light" backgroundColor="#1976D2" />
     </ThemeProvider>
   );
 }

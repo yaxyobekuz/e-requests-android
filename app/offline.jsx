@@ -1,23 +1,15 @@
-import { Pressable, StyleSheet, Text, View } from "react-native";
 import { MaterialIcons } from "@expo/vector-icons";
-import { useNetInfo } from "@react-native-community/netinfo";
 import { router } from "expo-router";
+import { Pressable, StyleSheet, Text, View } from "react-native";
 
 export default function OfflineScreen() {
-  const netInfo = useNetInfo();
-
   return (
     <View style={styles.container}>
       <MaterialIcons name="wifi-off" size={72} color="#777" />
-      <Text style={styles.title}>Internet yo'q</Text>
-      <Text style={styles.subtitle}>
-        Davom etish uchun internetga ulang.
-      </Text>
-      <Pressable
-        style={styles.button}
-        onPress={() => router.replace("/")}
-      >
-        <Text style={styles.buttonText}>Qayta urinib ko'rish</Text>
+      <Text style={styles.title}>Internet yo&apos;q</Text>
+      <Text style={styles.subtitle}>Davom etish uchun internetga ulang.</Text>
+      <Pressable style={styles.button} onPress={() => router.replace("/")}>
+        <Text style={styles.buttonText}>Qayta urinib ko&apos;rish</Text>
       </Pressable>
     </View>
   );
